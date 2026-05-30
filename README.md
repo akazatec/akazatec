@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hey, I'm Arjun
+# 👋 Hey, I'm AKAZA
 
 ### 🔐 Cybersecurity Enthusiast | ☁️ Cloud Learner | 🤖 AI Explorer
 
